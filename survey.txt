@@ -1,0 +1,29 @@
+CSC444 Data Visualization
+Assignment 0
+
+
+Info about you:
+* Your Name: Calvin Briscoe
+* Pronoun Preferences: He/Him
+
+
+1. Data is important and I want to better represent data since I plan on working in biotech/ bioinformatics where representing data is very important.
+
+2. How to represent different forms of data
+
+3. Python - 3 years, java - 3 years, C - 1 semester, R -  1 year
+
+4. No
+
+5. No experience 
+
+6. No
+
+7. Biochemistry Lab stuff, I think it was spectroscopy data for a enzyme reaction which was a couple thousand entries big, but we only used excel to analyze it. 
+
+8. I really dont remember any good visulizations 
+
+9. Same as 8
+
+10. I saw a video about the creation of penicillin which was interesting and how it works by the beta- lactam ring binding to certain protiens that synthasizes  pepidoglycan which makes up the cell wall in gram positive bacteria, thus preventing them from reproducing making it a good antibiotic.Also I thought it was cool that Alaxander Fleming, the person who discovered pencillin didn't actually create the antibiotic, he just found the mould reposible for it.
+(base) calvinbriscoe@Calvins-Air CSC_444 % 
